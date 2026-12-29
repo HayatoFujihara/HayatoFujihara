@@ -1,6 +1,6 @@
 # Hey there 👋 I'm Hayato
 
-ML Engineer / Engineering Manager at [Elith Inc.](https://elith.co.jp/)
+Data Scientist at [ABEJA Inc.](https://www.abejainc.com/)
 
 Kaggle Competitions Master (peak **#157** globally). Into AI Security & Red Teaming.
 
@@ -11,7 +11,7 @@ Kaggle Competitions Master (peak **#157** globally). Into AI Security & Red Team
 <table>
   <tr>
     <td><b>Kaggle</b></td>
-    <td>Competitions Master — 1🥇 6🥈 3🥉</td>
+    <td>Competitions Master — 1🥇 7🥈 4🥉</td>
     <td><a href="https://kaggle.com/hayatofujihara">Profile</a></td>
   </tr>
   <tr>
